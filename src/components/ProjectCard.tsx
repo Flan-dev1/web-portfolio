@@ -10,7 +10,7 @@ function ProjectCard({
 }: {
   image: string;
   ghlink: string;
-  link: string;
+  link?: string;
   header: string;
   text: string;
   stack: Array<string>;

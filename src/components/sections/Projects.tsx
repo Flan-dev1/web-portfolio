@@ -22,7 +22,6 @@ function Projects() {
             <ProjectCard
               image={mernImage}
               ghlink="https://github.com/Flan-dev1/mern-game"
-              link="https://mern-game.vercel.app/"
               header="MERN Stack Game"
               text="A simple 'Name Game' where users can add their name. When the list exceeds 10 entries, a random entry is replaced."
               stack={mern}
